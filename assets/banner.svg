@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 240" role="img" aria-label="Telecom Customer Churn Analysis">
+<rect width="840" height="240" rx="8" fill="#3b1f2b"/>
+<rect width="840" height="8" fill="#ff8a5b"/>
+<text x="420" y="66" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="32" font-weight="700" fill="#fff4ee">Telecom Customer Churn Analysis</text>
+<text x="420" y="96" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" fill="#e3c4bd">SQL Server, Power BI and a Random Forest model</text>
+<text x="130" y="160" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#ff8a5b">6,418</text>
+<text x="130" y="182" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#e3c4bd">customers</text>
+<text x="323" y="160" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#ff8a5b">27.0%</text>
+<text x="323" y="182" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#e3c4bd">churn rate</text>
+<text x="516" y="160" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#ff8a5b">84%</text>
+<text x="516" y="182" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#e3c4bd">test accuracy</text>
+<text x="709" y="160" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#ff8a5b">378</text>
+<text x="709" y="182" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#e3c4bd">new joiners at risk</text>
+<text x="420" y="220" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#e3c4bd">Project by Amit Kumar Behera</text>
+</svg>
