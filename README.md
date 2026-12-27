@@ -1,7 +1,5 @@
 ![Telecom Customer Churn Analysis](assets/banner.svg)
 
-![SQL Server](https://img.shields.io/badge/SQL_Server-b23a48?style=flat-square) ![Power BI](https://img.shields.io/badge/Power_BI-b23a48?style=flat-square) ![Python](https://img.shields.io/badge/Python-b23a48?style=flat-square) ![scikit-learn](https://img.shields.io/badge/scikit--learn-b23a48?style=flat-square)
-
 I studied why a telecom company's customers leave and built a model to flag which new joiners are likely to leave next. The full walkthrough is in the [case study (PDF)](case_study.pdf).
 
 ## Problem statement
